@@ -1,37 +1,69 @@
 # Bardiya Alizadeh · Farland_game
 
-<!-- BLENDER_SOURCES_START -->
-
-### [Blender source archive · 28 file entries / 25 source packages 🎬📂](https://github.com/FarlandGame/Animation-Portfolio/blob/main/sources/blender/en/index.md)
-
-<!-- BLENDER_SOURCES_END -->
-
 [English](https://github.com/FarlandGame/FarlandGame/blob/main/README.md) · [فارسی](https://github.com/FarlandGame/FarlandGame/blob/main/docs/README.fa.md) · [日本語](https://github.com/FarlandGame/FarlandGame/blob/main/docs/README.ja.md) · [Русский](https://github.com/FarlandGame/FarlandGame/blob/main/docs/README.ru.md)
 
-I'm **Bardiya Alizadeh**, also known as **Kabir** and **Farland_game**. This page brings together my software projects and creative work.
+**Android developer and visual creator**
+
+I’m Bardiya Alizadeh (Kabir), also known as Farland_game. My work includes apps for everyday tasks, 3D animation, and illustrated learning materials.
+
+[Browse the full portfolio](#portfolio-directory) · [Work enquiries](mailto:farland.game158@gmail.com) · [All links](https://farlandgame.github.io/Personal-Portfolio/links/?lang=en)
+
+<!-- SELECTED_WORK_START -->
+<a id="selected-work"></a>
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/en.md">RokhDesk</a></h3>
+<p align="center"><a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/en.md"><img src="https://raw.githubusercontent.com/FarlandGame/Apps-Portfolio/main/assets/rokhdesk/en/rokhdesk-cover-1920x1080.png" width="360" alt="RokhDesk"></a></p>
+<p>I designed and developed a Persian Android app for a barbershop in Maragheh. The case study shows customer records, Jalali bookings, and account balances in the app.</p>
+<p><strong><a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/en.md">Watch the demo and read the case study</a></strong></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/en.md">NOVA TECH 2026</a></h3>
+<p align="center"><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/en.md"><img src="https://raw.githubusercontent.com/FarlandGame/Office-Portfolio/main/assets/nova-tech/promotion/en/cover.png" width="360" alt="NOVA TECH 2026"></a></p>
+<p>I built a 24-page annual report for a fictional company. The project includes 10 editable charts, an Excel data model, and a reusable Word template.</p>
+<p><strong><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/en.md">Preview the report and download the files</a></strong></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial">Visual Animation Tutorial</a></h3>
+<p align="center"><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial"><img src="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/persian-cover.jpg" width="132" alt="Visual Animation Tutorial"></a></p>
+<p>Armiya and I worked on this illustrated guide to making 2D scenes in Stick Nodes. The Persian edition has been published in print and digital formats.</p>
+<p><strong><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial">Preview the book and see publication links</a></strong></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/en/main.md">Blender animation</a></h3>
+<p align="center"><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/en/main.md"><img src="https://raw.githubusercontent.com/FarlandGame/Animation-Portfolio/main/media/stills/main-08.jpg" width="360" alt="Blender animation"></a></p>
+<p>Eight of my 3D clips show character introductions, lighting, and movement. The last two also include After Effects editing.</p>
+<p><strong><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/en/main.md">Watch the clips and explore the projects</a></strong><br><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/en/main.md#08--the-apex-creator-profile-cards">Watch THE APEX clip 08 · 4K</a></p>
+</td>
+</tr>
+</table>
+<!-- SELECTED_WORK_END -->
 
 <!-- PORTFOLIO_DIRECTORY_START -->
 <a id="portfolio-directory"></a>
-## Explore my portfolio ✨
-
-Pick a card to watch, read or download. Each section has its own introduction and project details. 🎮🎬
+## Browse the full portfolio
 
 | | |
 |:--:|:--:|
-| <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/en/main.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/blender.svg" width="350" alt="Blender · 3D animation"></a><br><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/en/main.md">Blender · 3D animation</a> | <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/en/roblox.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/roblox.svg" width="350" alt="Roblox · Studio & edits"></a><br><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/en/roblox.md">Roblox · Studio & edits</a> |
-| <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/history/phone-era/en/index.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/phone-2d.svg" width="350" alt="Phone-era · 2D & early work"></a><br><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/history/phone-era/en/index.md">Phone-era · 2D & early work</a> | <a href="https://farlandgame.github.io/Personal-Portfolio/?lang=en"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/personal.svg" width="350" alt="My story · photos & videos"></a><br><a href="https://farlandgame.github.io/Personal-Portfolio/?lang=en">My story · photos & videos</a> |
-| <a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/en.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/rokhdesk.svg" width="350" alt="RokhDesk · Android salon management"></a><br><a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/en.md">RokhDesk · Android salon management</a> | <a href="https://github.com/FarlandGame/Farland_autcliker"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/autoclicker.svg" width="350" alt="Farland_autcliker"></a><br><a href="https://github.com/FarlandGame/Farland_autcliker">Farland_autcliker</a> |
-| <a href="https://github.com/FarlandGame/Vexland_Manhunt"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/manhunt.svg" width="350" alt="Vexland_Manhunt"></a><br><a href="https://github.com/FarlandGame/Vexland_Manhunt">Vexland_Manhunt</a> | <a href="https://github.com/FarlandGame/GoldBrain"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/goldbrain.svg" width="350" alt="GoldBrain · archived source"></a><br><a href="https://github.com/FarlandGame/GoldBrain">GoldBrain · archived source</a> |
-| <a href="https://farlandgame.github.io/Music-Portfolio/?lang=en"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/music.svg" width="350" alt="Music · Persian & Japanese"></a><br><a href="https://farlandgame.github.io/Music-Portfolio/?lang=en">Music · Persian & Japanese</a> | <a href="https://github.com/FarlandGame/Visual-Animation-Tutorial"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/book.svg" width="350" alt="Visual Animation Tutorial · book"></a><br><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial">Visual Animation Tutorial · book</a> |
-| <a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.en.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/credentials.svg" width="350" alt="Credentials · speaking & swimming"></a><br><a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.en.md">Credentials · speaking & swimming</a> | <a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/README.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/office.svg" alt="Office · Word and PowerPoint" width="350"></a><br><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/README.md">Office · Word and PowerPoint</a> |
+| <a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/en.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/rokhdesk.svg" width="260" alt="RokhDesk · Android salon management"></a><br><a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/en.md">RokhDesk · Android salon management</a> | <a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/README.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/office.svg" alt="Office · Word and PowerPoint" width="260"></a><br><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/README.md">Office · Word and PowerPoint</a> |
+| <a href="https://github.com/FarlandGame/Visual-Animation-Tutorial"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/book.svg" width="260" alt="Visual Animation Tutorial · book"></a><br><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial">Visual Animation Tutorial · book</a> | <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/en/main.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/blender.svg" width="260" alt="Blender · 3D animation"></a><br><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/en/main.md">Blender · 3D animation</a> |
+| <a href="https://github.com/FarlandGame/Vexland_Manhunt"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/manhunt.svg" width="260" alt="Vexland_Manhunt"></a><br><a href="https://github.com/FarlandGame/Vexland_Manhunt">Vexland_Manhunt</a> | <a href="https://github.com/FarlandGame/Farland_autcliker"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/autoclicker.svg" width="260" alt="Farland_autcliker"></a><br><a href="https://github.com/FarlandGame/Farland_autcliker">Farland_autcliker</a> |
+| <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/en/roblox.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/roblox.svg" width="260" alt="Roblox · Studio & edits"></a><br><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/en/roblox.md">Roblox · Studio & edits</a> | <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/history/phone-era/en/index.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/phone-2d.svg" width="260" alt="Phone-era · 2D & early work"></a><br><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/history/phone-era/en/index.md">Phone-era · 2D & early work</a> |
+| <a href="https://farlandgame.github.io/Music-Portfolio/?lang=en"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/music.svg" width="260" alt="Music · Persian & Japanese"></a><br><a href="https://farlandgame.github.io/Music-Portfolio/?lang=en">Music · Persian & Japanese</a> | <a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.en.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/credentials.svg" width="260" alt="Credentials · speaking & swimming"></a><br><a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.en.md">Credentials · speaking & swimming</a> |
+| <a href="https://github.com/FarlandGame/GoldBrain"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/goldbrain.svg" width="260" alt="GoldBrain · archived source"></a><br><a href="https://github.com/FarlandGame/GoldBrain">GoldBrain · archived source</a> | <a href="https://farlandgame.github.io/Personal-Portfolio/?lang=en"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/personal.svg" width="260" alt="My story · photos & videos"></a><br><a href="https://farlandgame.github.io/Personal-Portfolio/?lang=en">My story · photos & videos</a> |
 
 <!-- PORTFOLIO_DIRECTORY_END -->
+
+<a id="featured-work"></a>
 
 <!-- APPS_SHOWCASE_START -->
 
 ## [Apps & Product Work](https://github.com/FarlandGame/Apps-Portfolio/blob/main/README.md)
-
-[![RokhDesk](https://raw.githubusercontent.com/FarlandGame/Apps-Portfolio/main/assets/rokhdesk/en/rokhdesk-cover-1920x1080.png)](https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/en.md)
 
 A commissioned Persian Android application for salon customer records, Jalali appointments and customer accounts. Developed for **Rokh Be Rokh Barbershop, Maragheh, Iran**; **Mr. Hamid** is the operator. This is a product case study with real interface recordings.
 
@@ -42,8 +74,6 @@ A commissioned Persian Android application for salon customer records, Jalali ap
 <!-- OFFICE_SHOWCASE_START -->
 
 ## [Office & Document Engineering](https://github.com/FarlandGame/Office-Portfolio/blob/main/README.md)
-
-[![NOVA TECH](https://raw.githubusercontent.com/FarlandGame/Office-Portfolio/main/assets/nova-tech/promotion/en/cover.png)](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/en.md)
 
 A three-week Word project with a 24-page report, ten native charts, a reusable template and an Excel data model.
 
@@ -57,128 +87,50 @@ NOVA TECH, its executives and all company figures are fictional. This is a portf
 
 <!-- OFFICE_SHOWCASE_END -->
 
+<!-- BOOK_SHOWCASE_START -->
+## [Visual Animation Tutorial · آموزش انیمیشن سازی تصویری](https://github.com/FarlandGame/Visual-Animation-Tutorial)
 
-<!-- LINKS_HUB_START -->
-<p align="center"><a href="https://farlandgame.github.io/Personal-Portfolio/links/?lang=en"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/links.svg" width="720" alt="Open all my links · animated cards & sound controls"></a></p>
+<!-- PLAYFUL_BOOK_START -->
+> Even a stick figure deserves a dramatic entrance. First pose today, your own little scene next. 📚🎬
+<!-- PLAYFUL_BOOK_END -->
 
-[🔗 Open all my links · animated cards & sound controls](https://farlandgame.github.io/Personal-Portfolio/links/?lang=en)
-<!-- LINKS_HUB_END -->
+**An illustrated animation book project by twin brothers Bardiya Alizadeh (Kabir) · Farland_game and Armiya Alizadeh (Kabir) · ArmiyaFbix.**
 
-<!-- PLAYFUL_ABOUT_START -->
-**My signature intro 🎤**
+From a character's first wave to a short scene of your own, this **77-page Persian guide** makes animation approachable through screenshots, marked controls and practical exercises. The hands-on core uses **Stick Nodes** on a phone: import characters and backgrounds, build poses, explore timing and tweening, move the camera, create reusable effects, arrange the scene and finish with a short introduction to editing and sound.
 
-> My name is Bardiya Kabir — Mr. King of Gods. But you can call me Farland_game.
+Its strength is the connection between seeing and doing. Small, encouraging lessons give beginners a concrete next step, while custom figures, camera movement and shared motion leave room to make the result their own. Six chapters connect a short introduction to animation history and styles with an increasingly creative 2D workflow.
 
-## Call me Kabir 😎
+**Persian print edition:** [Motekhassesan Publishing](https://shop.motekhassesan.com/product/آموزش-انیمیشن-سازی-تصویری/) · [Digikala](https://www.digikala.com/product/dkp-20238095/). **Persian digital edition:** [Taaghche](https://taaghche.com/book/235981/آموزش-انیمیشن-سازی-تصویری). ISBN **978-622-449-026-1**.
 
-I'm **Bardiya Alizadeh**, and **Kabir** is the name I chose for myself. **Farland_game** is my creative identity. I aim high: I want to make work people remember, build a name of my own and lead a creative team with ideas worth bringing to life.
+The Persian cover and current catalogues list Bardiya; this portfolio also recognises Armiya's contribution and their shared English edition. **The yellow-cover English edition, Visual Animation Tutorial, is forthcoming on Amazon; the purchase link will be added after publication.**
 
-My story starts around age six, exploring my aunt's phone and laptop with my twin brother **Armiya**. Minecraft helped spark an early dream of making games. Limited access to equipment led me to **Stick Nodes animation on a phone**; getting my own laptop around fifteen opened the door to programming, **Blender**, **After Effects** and bigger projects with friends.
+[Read the full introduction, see the cover and look inside](https://github.com/FarlandGame/Visual-Animation-Tutorial) · [Meet Armiya on YouTube](https://www.youtube.com/@ArmiyaFabix)
 
-I'm warm, ambitious and competitive, and I enjoy organising people around a shared project. Saul Goodman from **Better Call Saul** inspires my interest in confidence, quick thinking and persuasive speaking. My long-term plan starts with **studying animation in Japan**, sharing what I learn through teaching, and building an **international animation studio with specialist branches**, with a game studio further down the road. 🇯🇵🎬
+**Book introduction languages (18):**
 
-> My quest log: animation, coding, a book, a team… apparently the “accept new quest” button works very well. 🎮🔥
+[English](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/README.md) · [日本語](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ja.md) · [فارسی](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.fa.md) · [Deutsch](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.de.md) · [Français](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.fr.md) · [Español](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.es.md) · [Português (Brasil)](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.pt-BR.md) · [Italiano](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.it.md) · [Nederlands](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.nl.md) · [Polski](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.pl.md) · [Українська](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.uk.md) · [Türkçe](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.tr.md) · [Русский](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ru.md) · [简体中文](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.zh-CN.md) · [繁體中文](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.zh-TW.md) · [한국어](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ko.md) · [हिन्दी](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.hi.md) · [Bahasa Indonesia](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.id.md)
 
-[Read my full story — available in 18 languages](https://github.com/FarlandGame/FarlandGame/blob/main/docs/story.en.md)
+<!-- BOOK_RECOGNITION_START -->
+### Book-authorship recognition 🏅
 
-### Fan art? I would love to see it! 🎨🔥
+I received a certificate of appreciation from the Maragheh Education Administration for authoring Visual Animation Tutorial. The photographed certificate names Bardiya Alizadeh and is dated 1404/09/09 (Solar Hijri).
 
-I'd love to see your take on **my Minecraft and Roblox avatars**, or a cartoon or caricature of **me**: funny, dramatic, stylish or completely your own. If you share your artwork on **Pinterest or another platform**, credit **Farland_game** and link back to [my portfolio](https://github.com/FarlandGame) so people can find the creator who inspired it. Your style is the point—give the character your own twist. 😎
+> From a first animation frame to a book—and a certificate in the quest log. 📚✨
 
-[Character references for artists 🎨](https://github.com/FarlandGame/FarlandGame/blob/main/docs/story.en.md#fan-art) · [My Roblox profile](https://www.roblox.com/users/7889384276/profile)
-
-*Dorood when we meet, bedrood until next time — my own way of saying hello and goodbye. 👋*
-
-<!-- PLAYFUL_ABOUT_END -->
-
-<!-- PERSONAL_SHOWCASE_START -->
-## My Story — Kabir behind Farland_game 📸🎬
-
-I’m Bardiya Alizadeh, also known as Kabir and Farland_game. These 134 supplied images and 12 videos bring together childhood and personal memories, family and friends, book-related photos, portrait edits, and artwork from THE APEX, our Minecraft story-server project in progress. A short 11.67-second Minecraft-style animation is included too.
-
-> My quest log finally includes the person holding the controller. 🎮📸
-
-<p><a href="https://farlandgame.github.io/Personal-Portfolio/"><img src="https://raw.githubusercontent.com/FarlandGame/Personal-Portfolio/main/images/personal-057.jpg" width="230" alt="Book memories"></a> <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/assets/section-covers/the-apex-color.png"><img src="https://raw.githubusercontent.com/FarlandGame/Animation-Portfolio/main/assets/section-covers/the-apex-color.png" width="230" alt="THE APEX color poster"></a> <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/assets/section-covers/the-apex-neon.png"><img src="https://raw.githubusercontent.com/FarlandGame/Animation-Portfolio/main/assets/section-covers/the-apex-neon.png" width="230" alt="THE APEX neon poster"></a></p>
-
-[All 134 images](https://github.com/FarlandGame/Personal-Portfolio/blob/main/gallery/en/all.md) · [▶ Videos & edits](https://farlandgame.github.io/Personal-Portfolio/) · [My Story — Kabir behind Farland_game](https://github.com/FarlandGame/Personal-Portfolio/blob/main/README.md)
-<!-- PERSONAL_SHOWCASE_END -->
-
-<!-- MUSIC_SHOWCASE_START -->
-## Music & Cover Art 🎧🎵
-
-Two AI-assisted music projects in Japanese and Persian, created and directed by Bardiya Alizadeh (Kabir), known as Farland_game.
-
-> My quest log now has a soundtrack. Apparently animation and coding needed background music. 🎮🎵
-
-<p><a href="https://farlandgame.github.io/Music-Portfolio/#come-rain"><img src="https://raw.githubusercontent.com/FarlandGame/Music-Portfolio/main/covers/come-rain.png" width="300" alt="Come, Rain — Farland_game"></a> <a href="https://farlandgame.github.io/Music-Portfolio/#times-wheel-turns-back"><img src="https://raw.githubusercontent.com/FarlandGame/Music-Portfolio/main/covers/times-wheel-turns-back.png" width="300" alt="Time’s Wheel Turns Back — Farland_game"></a></p>
-
-**[雨よ来い · Come, Rain](https://farlandgame.github.io/Music-Portfolio/#come-rain)**
-
-**[چرخ زمان بازمیگردد · Time’s Wheel Turns Back](https://farlandgame.github.io/Music-Portfolio/#times-wheel-turns-back)**
-
-Ideas: Claude → lyrics: ChatGPT → music: Suno → audio extraction: InShot → cover design: Photoshop + AI. The creator says both tracks were also published on his SoundCloud.
-
-[▶ Listen to both tracks](https://farlandgame.github.io/Music-Portfolio/) · [Music & Cover Art](https://github.com/FarlandGame/Music-Portfolio/blob/main/README.md) · [SoundCloud](https://soundcloud.com/bardiya-kabir-798008614)
-<!-- MUSIC_SHOWCASE_END -->
-
-<!-- CREDENTIALS_SHOWCASE_START -->
-## Beyond the screen: voice & swimming 🎤🏊
-
-Creativity is not my only training ground. Here are my public-speaking course record and swimming participation documents, alongside my own competition recollection.
-
-### [Public Speaking & Presentation 🎤](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/public-speaking.en.md)
-
-**Public-speaking course · 30 hours · 100/100**
-
-<a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/speaking-sticker.svg"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/speaking-sticker.svg" width="65" alt=""></a>
-
-<!-- DOCUMENT_PAIR_SPEAKING_START -->
+<!-- DOCUMENT_PAIR_BOOK_START -->
 <table>
 <tr><th>Original document · public viewing copy</th><th>Unofficial English reading</th></tr>
-<tr><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/source-public-redacted.png"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/preview-public-redacted.jpg" width="300" alt="Original document · public viewing copy"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/speaking-translation.en.png"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/speaking-translation.en.png" width="300" alt="Unofficial English reading"></a></td></tr>
+<tr><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/certificate-cleaned.jpg"><img src="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/certificate-cleaned.jpg" width="300" alt="Original document · public viewing copy"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/book-translation.en.png"><img src="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/book-translation.en.png" width="300" alt="Unofficial English reading"></a></td></tr>
 </table>
-<!-- DOCUMENT_PAIR_SPEAKING_END -->
+<!-- DOCUMENT_PAIR_BOOK_END -->
 
-### [Swimming & Competition Experience 🏊](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/swimming.en.md)
+[Read the certificate and translation](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/recognition.en.md) · [Original photograph](https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/certificate-original.jpg) · [Unofficial English translation](https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/certificate-english-unofficial.png)
+<!-- BOOK_RECOGNITION_END -->
 
-**Swimming and lifesaving participation records**
-
-I recall placing first in a swimming competition at Rasad Pool, Maragheh. I do not remember the event date, stroke, distance or age category. Neither photographed certificate states a placing, so this recollection is not presented as a rank certified by these documents.
-
-<a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming-sticker.svg"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming-sticker.svg" width="65" alt=""></a>
-
-<!-- DOCUMENT_PAIR_FESTIVAL_START -->
-<table>
-<tr><th>Original document · public viewing copy</th><th>Unofficial English reading</th></tr>
-<tr><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-viewing-copy.jpg"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-viewing-copy.jpg" width="300" alt="Original document · public viewing copy"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-translation.en.png"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-translation.en.png" width="300" alt="Unofficial English reading"></a></td></tr>
-</table>
-<!-- DOCUMENT_PAIR_FESTIVAL_END -->
-
-[Public Speaking & Presentation 🎤](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/public-speaking.en.md) · [Swimming & Competition Experience 🏊](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/swimming.en.md)
-<!-- CREDENTIALS_SHOWCASE_END -->
-
-## Featured work
-
-<!-- GOLDBRAIN_SHOWCASE_START -->
-### [GoldBrain 🧠✨](https://github.com/FarlandGame/GoldBrain)
-
-**Seven months of learning, an ambitious financial-intelligence experiment, and an unfinished project you can continue.**
-
-Created together by **Bardiya Alizadeh (Kabir) · Farland_game** and my twin brother **Armiya Alizadeh (Kabir) · ArmiyaFbix**. I started with little programming experience and learned through experiments, online resources and AI assistance. The work combines an animated Flutter interface with a Python/FastAPI backend, market data, news, research forecasts and paper-trading APIs.
-
-The bigger Windows/Android vision included short- and long-term predictions and automatic Wallex trading with a user-selected budget. I stopped pursuing that full vision because of infrastructure demands, costs, complexity and financial risk. **The final prediction system and real-money trading were not completed or validated.** The preserved source, status notes and continuation guide are here for anyone who wants to study the work or carry it forward.
-
-> The brain had big plans. The infrastructure invoice had plans of its own. 🧠🧾😅
-
-<p><a href="https://github.com/FarlandGame/GoldBrain"><img src="https://raw.githubusercontent.com/FarlandGame/GoldBrain/main/assets/historical-promo-poster.png" width="640" alt="Historical GoldBrain promotional poster; original vision, not a verified current release"></a></p>
-
-*Historical promotional poster: original project vision, not a verified current release.*
-
-[Source & project story](https://github.com/FarlandGame/GoldBrain) · [Continue the project](https://github.com/FarlandGame/GoldBrain/blob/main/docs/CONTINUING.md) · [Current status](https://github.com/FarlandGame/GoldBrain/blob/main/docs/CURRENT_STATUS.md) · [English](https://github.com/FarlandGame/GoldBrain/blob/main/README.md) · [فارسی](https://github.com/FarlandGame/GoldBrain/blob/main/docs/README.fa.md) · [日本語](https://github.com/FarlandGame/GoldBrain/blob/main/docs/README.ja.md)
-<!-- GOLDBRAIN_SHOWCASE_END -->
+<!-- BOOK_SHOWCASE_END -->
 
 <!-- ANIMATION_SHOWCASE_START -->
-### [Animation & Visual Portfolio](https://github.com/FarlandGame/Animation-Portfolio)
+## [Animation & Visual Portfolio](https://github.com/FarlandGame/Animation-Portfolio)
 
 <!-- PLAYFUL_ANIMATION_START -->
 > Blocky characters, big ideas, and the universal animator side quest: waiting for the render. 🎬🍿
@@ -223,49 +175,13 @@ These are the surviving exports from my early phone-based creative years: StickN
 
 <!-- ANIMATION_SHOWCASE_END -->
 
-<!-- BOOK_SHOWCASE_START -->
-### [Visual Animation Tutorial · آموزش انیمیشن سازی تصویری](https://github.com/FarlandGame/Visual-Animation-Tutorial)
+<!-- BLENDER_SOURCES_START -->
 
-<!-- PLAYFUL_BOOK_START -->
-> Even a stick figure deserves a dramatic entrance. First pose today, your own little scene next. 📚🎬
-<!-- PLAYFUL_BOOK_END -->
+### [Blender source archive · 28 file entries / 25 source packages 🎬📂](https://github.com/FarlandGame/Animation-Portfolio/blob/main/sources/blender/en/index.md)
 
-<p align="center"><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial"><img src="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/persian-cover.jpg" width="240" alt="Purple cover of Visual Animation Tutorial, Persian edition"></a></p>
+<!-- BLENDER_SOURCES_END -->
 
-**An illustrated animation book project by twin brothers Bardiya Alizadeh (Kabir) · Farland_game and Armiya Alizadeh (Kabir) · ArmiyaFbix.**
-
-From a character's first wave to a short scene of your own, this **77-page Persian guide** makes animation approachable through screenshots, marked controls and practical exercises. The hands-on core uses **Stick Nodes** on a phone: import characters and backgrounds, build poses, explore timing and tweening, move the camera, create reusable effects, arrange the scene and finish with a short introduction to editing and sound.
-
-Its strength is the connection between seeing and doing. Small, encouraging lessons give beginners a concrete next step, while custom figures, camera movement and shared motion leave room to make the result their own. Six chapters connect a short introduction to animation history and styles with an increasingly creative 2D workflow.
-
-**Persian print edition:** [Motekhassesan Publishing](https://shop.motekhassesan.com/product/آموزش-انیمیشن-سازی-تصویری/) · [Digikala](https://www.digikala.com/product/dkp-20238095/). **Persian digital edition:** [Taaghche](https://taaghche.com/book/235981/آموزش-انیمیشن-سازی-تصویری). ISBN **978-622-449-026-1**.
-
-The Persian cover and current catalogues list Bardiya; this portfolio also recognises Armiya's contribution and their shared English edition. **The yellow-cover English edition, Visual Animation Tutorial, is forthcoming on Amazon; the purchase link will be added after publication.**
-
-[Read the full introduction, see the cover and look inside](https://github.com/FarlandGame/Visual-Animation-Tutorial) · [Meet Armiya on YouTube](https://www.youtube.com/@ArmiyaFabix)
-
-**Book introduction languages (18):**
-
-[English](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/README.md) · [日本語](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ja.md) · [فارسی](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.fa.md) · [Deutsch](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.de.md) · [Français](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.fr.md) · [Español](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.es.md) · [Português (Brasil)](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.pt-BR.md) · [Italiano](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.it.md) · [Nederlands](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.nl.md) · [Polski](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.pl.md) · [Українська](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.uk.md) · [Türkçe](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.tr.md) · [Русский](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ru.md) · [简体中文](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.zh-CN.md) · [繁體中文](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.zh-TW.md) · [한국어](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ko.md) · [हिन्दी](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.hi.md) · [Bahasa Indonesia](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.id.md)
-
-<!-- BOOK_RECOGNITION_START -->
-#### Book-authorship recognition 🏅
-
-I received a certificate of appreciation from the Maragheh Education Administration for authoring Visual Animation Tutorial. The photographed certificate names Bardiya Alizadeh and is dated 1404/09/09 (Solar Hijri).
-
-> From a first animation frame to a book—and a certificate in the quest log. 📚✨
-
-<!-- DOCUMENT_PAIR_BOOK_START -->
-<table>
-<tr><th>Original document · public viewing copy</th><th>Unofficial English reading</th></tr>
-<tr><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/certificate-cleaned.jpg"><img src="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/certificate-cleaned.jpg" width="300" alt="Original document · public viewing copy"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/book-translation.en.png"><img src="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/book-translation.en.png" width="300" alt="Unofficial English reading"></a></td></tr>
-</table>
-<!-- DOCUMENT_PAIR_BOOK_END -->
-
-[Read the certificate and translation](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/recognition.en.md) · [Original photograph](https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/certificate-original.jpg) · [Unofficial English translation](https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/certificate-english-unofficial.png)
-<!-- BOOK_RECOGNITION_END -->
-
-<!-- BOOK_SHOWCASE_END -->
+## Minecraft and Windows tools
 
 ### [Vexland_Manhunt](https://github.com/FarlandGame/Vexland_Manhunt)
 
@@ -382,6 +298,123 @@ The engine distinguishes physical mouse input from Windows-injected clicks, so i
 The public Windows ZIP includes the executable, source code, an interface preview, and English, Japanese, and Persian documentation. Extract it and open `Farland-Auto-Clicker/dist/Farland Auto Clicker.exe`; the packaged executable does not need a separate Python installation. The source targets Windows 10 or 11 and Python 3.10 or later, using Tkinter and the Windows API. The repository also includes six tests for scheduling, overlapping sides, cancellation, hotkeys, and injected-input filtering; they use simulated clicks.
 
 **Built with:** Python · Tkinter · Windows API · PyInstaller
+
+<!-- GOLDBRAIN_SHOWCASE_START -->
+## [GoldBrain 🧠✨](https://github.com/FarlandGame/GoldBrain)
+
+**Seven months of learning, an ambitious financial-intelligence experiment, and an unfinished project you can continue.**
+
+Created together by **Bardiya Alizadeh (Kabir) · Farland_game** and my twin brother **Armiya Alizadeh (Kabir) · ArmiyaFbix**. I started with little programming experience and learned through experiments, online resources and AI assistance. The work combines an animated Flutter interface with a Python/FastAPI backend, market data, news, research forecasts and paper-trading APIs.
+
+The bigger Windows/Android vision included short- and long-term predictions and automatic Wallex trading with a user-selected budget. I stopped pursuing that full vision because of infrastructure demands, costs, complexity and financial risk. **The final prediction system and real-money trading were not completed or validated.** The preserved source, status notes and continuation guide are here for anyone who wants to study the work or carry it forward.
+
+> The brain had big plans. The infrastructure invoice had plans of its own. 🧠🧾😅
+
+<p><a href="https://github.com/FarlandGame/GoldBrain"><img src="https://raw.githubusercontent.com/FarlandGame/GoldBrain/main/assets/historical-promo-poster.png" width="640" alt="Historical GoldBrain promotional poster; original vision, not a verified current release"></a></p>
+
+*Historical promotional poster: original project vision, not a verified current release.*
+
+[Source & project story](https://github.com/FarlandGame/GoldBrain) · [Continue the project](https://github.com/FarlandGame/GoldBrain/blob/main/docs/CONTINUING.md) · [Current status](https://github.com/FarlandGame/GoldBrain/blob/main/docs/CURRENT_STATUS.md) · [English](https://github.com/FarlandGame/GoldBrain/blob/main/README.md) · [فارسی](https://github.com/FarlandGame/GoldBrain/blob/main/docs/README.fa.md) · [日本語](https://github.com/FarlandGame/GoldBrain/blob/main/docs/README.ja.md)
+<!-- GOLDBRAIN_SHOWCASE_END -->
+
+<!-- CREDENTIALS_SHOWCASE_START -->
+## Beyond the screen: voice & swimming 🎤🏊
+
+Creativity is not my only training ground. Here are my public-speaking course record and swimming participation documents, alongside my own competition recollection.
+
+### [Public Speaking & Presentation 🎤](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/public-speaking.en.md)
+
+**Public-speaking course · 30 hours · 100/100**
+
+<a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/speaking-sticker.svg"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/speaking-sticker.svg" width="65" alt=""></a>
+
+<!-- DOCUMENT_PAIR_SPEAKING_START -->
+<table>
+<tr><th>Original document · public viewing copy</th><th>Unofficial English reading</th></tr>
+<tr><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/source-public-redacted.png"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/preview-public-redacted.jpg" width="300" alt="Original document · public viewing copy"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/speaking-translation.en.png"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/speaking-translation.en.png" width="300" alt="Unofficial English reading"></a></td></tr>
+</table>
+<!-- DOCUMENT_PAIR_SPEAKING_END -->
+
+### [Swimming & Competition Experience 🏊](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/swimming.en.md)
+
+**Swimming and lifesaving participation records**
+
+I recall placing first in a swimming competition at Rasad Pool, Maragheh. I do not remember the event date, stroke, distance or age category. Neither photographed certificate states a placing, so this recollection is not presented as a rank certified by these documents.
+
+<a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming-sticker.svg"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming-sticker.svg" width="65" alt=""></a>
+
+<!-- DOCUMENT_PAIR_FESTIVAL_START -->
+<table>
+<tr><th>Original document · public viewing copy</th><th>Unofficial English reading</th></tr>
+<tr><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-viewing-copy.jpg"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-viewing-copy.jpg" width="300" alt="Original document · public viewing copy"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-translation.en.png"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-translation.en.png" width="300" alt="Unofficial English reading"></a></td></tr>
+</table>
+<!-- DOCUMENT_PAIR_FESTIVAL_END -->
+
+[Public Speaking & Presentation 🎤](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/public-speaking.en.md) · [Swimming & Competition Experience 🏊](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/swimming.en.md)
+<!-- CREDENTIALS_SHOWCASE_END -->
+
+<!-- PERSONAL_SHOWCASE_START -->
+## My Story — Kabir behind Farland_game 📸🎬
+
+I’m Bardiya Alizadeh, also known as Kabir and Farland_game. These 134 supplied images and 12 videos bring together childhood and personal memories, family and friends, book-related photos, portrait edits, and artwork from THE APEX, our Minecraft story-server project in progress. A short 11.67-second Minecraft-style animation is included too.
+
+> My quest log finally includes the person holding the controller. 🎮📸
+
+<p><a href="https://farlandgame.github.io/Personal-Portfolio/"><img src="https://raw.githubusercontent.com/FarlandGame/Personal-Portfolio/main/images/personal-057.jpg" width="230" alt="Book memories"></a> <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/assets/section-covers/the-apex-color.png"><img src="https://raw.githubusercontent.com/FarlandGame/Animation-Portfolio/main/assets/section-covers/the-apex-color.png" width="230" alt="THE APEX color poster"></a> <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/assets/section-covers/the-apex-neon.png"><img src="https://raw.githubusercontent.com/FarlandGame/Animation-Portfolio/main/assets/section-covers/the-apex-neon.png" width="230" alt="THE APEX neon poster"></a></p>
+
+[All 134 images](https://github.com/FarlandGame/Personal-Portfolio/blob/main/gallery/en/all.md) · [▶ Videos & edits](https://farlandgame.github.io/Personal-Portfolio/) · [My Story — Kabir behind Farland_game](https://github.com/FarlandGame/Personal-Portfolio/blob/main/README.md)
+<!-- PERSONAL_SHOWCASE_END -->
+
+<!-- MUSIC_SHOWCASE_START -->
+## Music & Cover Art 🎧🎵
+
+Two AI-assisted music projects in Japanese and Persian, created and directed by Bardiya Alizadeh (Kabir), known as Farland_game.
+
+> My quest log now has a soundtrack. Apparently animation and coding needed background music. 🎮🎵
+
+<p><a href="https://farlandgame.github.io/Music-Portfolio/#come-rain"><img src="https://raw.githubusercontent.com/FarlandGame/Music-Portfolio/main/covers/come-rain.png" width="300" alt="Come, Rain — Farland_game"></a> <a href="https://farlandgame.github.io/Music-Portfolio/#times-wheel-turns-back"><img src="https://raw.githubusercontent.com/FarlandGame/Music-Portfolio/main/covers/times-wheel-turns-back.png" width="300" alt="Time’s Wheel Turns Back — Farland_game"></a></p>
+
+**[雨よ来い · Come, Rain](https://farlandgame.github.io/Music-Portfolio/#come-rain)**
+
+**[چرخ زمان بازمیگردد · Time’s Wheel Turns Back](https://farlandgame.github.io/Music-Portfolio/#times-wheel-turns-back)**
+
+Ideas: Claude → lyrics: ChatGPT → music: Suno → audio extraction: InShot → cover design: Photoshop + AI. The creator says both tracks were also published on his SoundCloud.
+
+[▶ Listen to both tracks](https://farlandgame.github.io/Music-Portfolio/) · [Music & Cover Art](https://github.com/FarlandGame/Music-Portfolio/blob/main/README.md) · [SoundCloud](https://soundcloud.com/bardiya-kabir-798008614)
+<!-- MUSIC_SHOWCASE_END -->
+
+<!-- PLAYFUL_ABOUT_START -->
+**My signature intro 🎤**
+
+> My name is Bardiya Kabir — Mr. King of Gods. But you can call me Farland_game.
+
+## Call me Kabir 😎
+
+I'm **Bardiya Alizadeh**, and **Kabir** is the name I chose for myself. **Farland_game** is my creative identity. I aim high: I want to make work people remember, build a name of my own and lead a creative team with ideas worth bringing to life.
+
+My story starts around age six, exploring my aunt's phone and laptop with my twin brother **Armiya**. Minecraft helped spark an early dream of making games. Limited access to equipment led me to **Stick Nodes animation on a phone**; getting my own laptop around fifteen opened the door to programming, **Blender**, **After Effects** and bigger projects with friends.
+
+I'm warm, ambitious and competitive, and I enjoy organising people around a shared project. Saul Goodman from **Better Call Saul** inspires my interest in confidence, quick thinking and persuasive speaking. My long-term plan starts with **studying animation in Japan**, sharing what I learn through teaching, and building an **international animation studio with specialist branches**, with a game studio further down the road. 🇯🇵🎬
+
+> My quest log: animation, coding, a book, a team… apparently the “accept new quest” button works very well. 🎮🔥
+
+[Read my full story — available in 18 languages](https://github.com/FarlandGame/FarlandGame/blob/main/docs/story.en.md)
+
+### Fan art? I would love to see it! 🎨🔥
+
+I'd love to see your take on **my Minecraft and Roblox avatars**, or a cartoon or caricature of **me**: funny, dramatic, stylish or completely your own. If you share your artwork on **Pinterest or another platform**, credit **Farland_game** and link back to [my portfolio](https://github.com/FarlandGame) so people can find the creator who inspired it. Your style is the point—give the character your own twist. 😎
+
+[Character references for artists 🎨](https://github.com/FarlandGame/FarlandGame/blob/main/docs/story.en.md#fan-art) · [My Roblox profile](https://www.roblox.com/users/7889384276/profile)
+
+*Dorood when we meet, bedrood until next time — my own way of saying hello and goodbye. 👋*
+
+<!-- PLAYFUL_ABOUT_END -->
+
+<!-- LINKS_HUB_START -->
+<p align="center"><a href="https://farlandgame.github.io/Personal-Portfolio/links/?lang=en"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/links.svg" width="720" alt="Open all my links · animated cards & sound controls"></a></p>
+
+[🔗 Open all my links · animated cards & sound controls](https://farlandgame.github.io/Personal-Portfolio/links/?lang=en)
+<!-- LINKS_HUB_END -->
 
 ## Find me
 

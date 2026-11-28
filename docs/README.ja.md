@@ -1,37 +1,69 @@
 # Bardiya Alizadeh · Farland_game
 
-<!-- BLENDER_SOURCES_START -->
-
-### [Blender制作アーカイブ・28項目／25件の制作ファイル配布 🎬📂](https://github.com/FarlandGame/Animation-Portfolio/blob/main/sources/blender/ja/index.md)
-
-<!-- BLENDER_SOURCES_END -->
-
 [English](https://github.com/FarlandGame/FarlandGame/blob/main/README.md) · [فارسی](https://github.com/FarlandGame/FarlandGame/blob/main/docs/README.fa.md) · [日本語](https://github.com/FarlandGame/FarlandGame/blob/main/docs/README.ja.md) · [Русский](https://github.com/FarlandGame/FarlandGame/blob/main/docs/README.ru.md)
 
-**Bardiya Alizadeh** です。**Kabir**、**Farland_game** という名前でも活動しています。このページでは、ソフトウェアのプロジェクトや創作活動を紹介しています。
+**Android開発・映像制作**
+
+Bardiya Alizadeh（Kabir）です。Farland_gameの名前で、実用アプリの開発、3Dアニメーション制作、図解教材づくりに取り組んでいます。
+
+[すべての作品を見る](#portfolio-directory) · [仕事のお問い合わせ](mailto:farland.game158@gmail.com) · [すべてのリンク](https://farlandgame.github.io/Personal-Portfolio/links/?lang=ja)
+
+<!-- SELECTED_WORK_START -->
+<a id="selected-work"></a>
+## 主な制作実績
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/ja.md">RokhDesk</a></h3>
+<p align="center"><a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/ja.md"><img src="https://raw.githubusercontent.com/FarlandGame/Apps-Portfolio/main/assets/rokhdesk/ja/rokhdesk-cover-1920x1080.png" width="360" alt="RokhDesk"></a></p>
+<p>マラーゲの理髪店向けにペルシア語のAndroidアプリを設計・開発しました。デモでは、顧客情報、イラン暦での予約、残高の管理を確認できます。</p>
+<p><strong><a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/ja.md">デモと事例紹介を見る</a></strong></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/ja.md">NOVA TECH 2026</a></h3>
+<p align="center"><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/ja.md"><img src="https://raw.githubusercontent.com/FarlandGame/Office-Portfolio/main/assets/nova-tech/promotion/ja/cover.png" width="360" alt="NOVA TECH 2026"></a></p>
+<p>架空企業の年次報告書を24ページで制作しました。編集可能なグラフ10点、Excelのデータモデル、再利用できるWordテンプレートを収録しています。</p>
+<p><strong><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/ja.md">報告書の見本と配布ファイルを見る</a></strong></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ja.md">Visual Animation Tutorial</a></h3>
+<p align="center"><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ja.md"><img src="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/persian-cover.jpg" width="132" alt="Visual Animation Tutorial"></a></p>
+<p>Armiyaと一緒に、Stick Nodesで2Dシーンを作る図解ガイドを制作しました。ペルシア語版は紙と電子書籍で刊行されています。</p>
+<p><strong><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ja.md">試し読みと刊行情報を見る</a></strong></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/ja/main.md">Blenderアニメーション</a></h3>
+<p align="center"><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/ja/main.md"><img src="https://raw.githubusercontent.com/FarlandGame/Animation-Portfolio/main/media/stills/main-08.jpg" width="360" alt="Blenderアニメーション"></a></p>
+<p>3D制作から、キャラクター紹介、ライティング、動きを見せる映像8本を公開しています。最後の2本はAfter Effectsでも編集しました。</p>
+<p><strong><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/ja/main.md">映像と制作プロジェクトを見る</a></strong><br><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/ja/main.md#08--the-apexクリエイタープロフィールカード">THE APEXの映像08を見る・4K</a></p>
+</td>
+</tr>
+</table>
+<!-- SELECTED_WORK_END -->
 
 <!-- PORTFOLIO_DIRECTORY_START -->
 <a id="portfolio-directory"></a>
-## ポートフォリオを見てみよう ✨
-
-カードを選んで、動画・作品紹介・ダウンロードへ。各セクションに詳しい説明があります。🎮🎬
+## すべての作品を見る
 
 | | |
 |:--:|:--:|
-| <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/ja/main.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/blender.svg" width="350" alt="Blender · 3Dアニメーション"></a><br><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/ja/main.md">Blender · 3Dアニメーション</a> | <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/ja/roblox.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/roblox.svg" width="350" alt="Roblox · Studioと編集"></a><br><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/ja/roblox.md">Roblox · Studioと編集</a> |
-| <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/history/phone-era/ja/index.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/phone-2d.svg" width="350" alt="スマホ時代 · 2Dと初期作品"></a><br><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/history/phone-era/ja/index.md">スマホ時代 · 2Dと初期作品</a> | <a href="https://farlandgame.github.io/Personal-Portfolio/?lang=ja"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/personal.svg" width="350" alt="私の物語 · 写真と動画"></a><br><a href="https://farlandgame.github.io/Personal-Portfolio/?lang=ja">私の物語 · 写真と動画</a> |
-| <a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/ja.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/rokhdesk.svg" width="350" alt="RokhDesk · Androidサロン管理"></a><br><a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/ja.md">RokhDesk · Androidサロン管理</a> | <a href="https://github.com/FarlandGame/Farland_autcliker"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/autoclicker.svg" width="350" alt="Farland_autcliker"></a><br><a href="https://github.com/FarlandGame/Farland_autcliker">Farland_autcliker</a> |
-| <a href="https://github.com/FarlandGame/Vexland_Manhunt"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/manhunt.svg" width="350" alt="Vexland_Manhunt"></a><br><a href="https://github.com/FarlandGame/Vexland_Manhunt">Vexland_Manhunt</a> | <a href="https://github.com/FarlandGame/GoldBrain"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/goldbrain.svg" width="350" alt="GoldBrain · ソースアーカイブ"></a><br><a href="https://github.com/FarlandGame/GoldBrain">GoldBrain · ソースアーカイブ</a> |
-| <a href="https://farlandgame.github.io/Music-Portfolio/?lang=ja"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/music.svg" width="350" alt="音楽 · ペルシャ語と日本語"></a><br><a href="https://farlandgame.github.io/Music-Portfolio/?lang=ja">音楽 · ペルシャ語と日本語</a> | <a href="https://github.com/FarlandGame/Visual-Animation-Tutorial"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/book.svg" width="350" alt="Visual Animation Tutorial · 書籍"></a><br><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial">Visual Animation Tutorial · 書籍</a> |
-| <a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.ja.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/credentials.svg" width="350" alt="証明書 · スピーチと水泳"></a><br><a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.ja.md">証明書 · スピーチと水泳</a> | <a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/docs/README.ja.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/office.svg" alt="Office · WordとPowerPoint" width="350"></a><br><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/docs/README.ja.md">Office · WordとPowerPoint</a> |
+| <a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/ja.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/rokhdesk.svg" width="260" alt="RokhDesk · Androidサロン管理"></a><br><a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/ja.md">RokhDesk · Androidサロン管理</a> | <a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/docs/README.ja.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/office.svg" alt="Office · WordとPowerPoint" width="260"></a><br><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/docs/README.ja.md">Office · WordとPowerPoint</a> |
+| <a href="https://github.com/FarlandGame/Visual-Animation-Tutorial"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/book.svg" width="260" alt="Visual Animation Tutorial · 書籍"></a><br><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial">Visual Animation Tutorial · 書籍</a> | <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/ja/main.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/blender.svg" width="260" alt="Blender · 3Dアニメーション"></a><br><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/ja/main.md">Blender · 3Dアニメーション</a> |
+| <a href="https://github.com/FarlandGame/Vexland_Manhunt"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/manhunt.svg" width="260" alt="Vexland_Manhunt"></a><br><a href="https://github.com/FarlandGame/Vexland_Manhunt">Vexland_Manhunt</a> | <a href="https://github.com/FarlandGame/Farland_autcliker"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/autoclicker.svg" width="260" alt="Farland_autcliker"></a><br><a href="https://github.com/FarlandGame/Farland_autcliker">Farland_autcliker</a> |
+| <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/ja/roblox.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/roblox.svg" width="260" alt="Roblox · Studioと編集"></a><br><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/collections/ja/roblox.md">Roblox · Studioと編集</a> | <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/history/phone-era/ja/index.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/phone-2d.svg" width="260" alt="スマホ時代 · 2Dと初期作品"></a><br><a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/history/phone-era/ja/index.md">スマホ時代 · 2Dと初期作品</a> |
+| <a href="https://farlandgame.github.io/Music-Portfolio/?lang=ja"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/music.svg" width="260" alt="音楽 · ペルシャ語と日本語"></a><br><a href="https://farlandgame.github.io/Music-Portfolio/?lang=ja">音楽 · ペルシャ語と日本語</a> | <a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.ja.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/credentials.svg" width="260" alt="証明書 · スピーチと水泳"></a><br><a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.ja.md">証明書 · スピーチと水泳</a> |
+| <a href="https://github.com/FarlandGame/GoldBrain"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/goldbrain.svg" width="260" alt="GoldBrain · ソースアーカイブ"></a><br><a href="https://github.com/FarlandGame/GoldBrain">GoldBrain · ソースアーカイブ</a> | <a href="https://farlandgame.github.io/Personal-Portfolio/?lang=ja"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/personal.svg" width="260" alt="私の物語 · 写真と動画"></a><br><a href="https://farlandgame.github.io/Personal-Portfolio/?lang=ja">私の物語 · 写真と動画</a> |
 
 <!-- PORTFOLIO_DIRECTORY_END -->
+
+<a id="featured-work"></a>
 
 <!-- APPS_SHOWCASE_START -->
 
 ## [アプリとプロダクト開発](https://github.com/FarlandGame/Apps-Portfolio/blob/main/docs/README.ja.md)
-
-[![RokhDesk](https://raw.githubusercontent.com/FarlandGame/Apps-Portfolio/main/assets/rokhdesk/ja/rokhdesk-cover-1920x1080.png)](https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/ja.md)
 
 顧客情報、ジャラリ暦の予約、顧客ごとの会計を扱う、ペルシャ語中心の受託Androidアプリ。イラン・マラーゲの**Rokh Be Rokh理髪店**向けに開発し、利用者・管理者は**Hamid氏**です。実際の画面と操作録画を掲載しています。
 
@@ -42,8 +74,6 @@
 <!-- OFFICE_SHOWCASE_START -->
 
 ## [Office・ドキュメント設計](https://github.com/FarlandGame/Office-Portfolio/blob/main/docs/README.ja.md)
-
-[![NOVA TECH](https://raw.githubusercontent.com/FarlandGame/Office-Portfolio/main/assets/nova-tech/promotion/ja/cover.png)](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/ja.md)
 
 3週間で制作したWord作品。24ページのレポート、10個のネイティブグラフ、再利用可能なテンプレート、Excelデータモデルを収録。
 
@@ -57,128 +87,50 @@ NOVA TECH、役員、企業データはすべて架空です。実在企業か�
 
 <!-- OFFICE_SHOWCASE_END -->
 
+<!-- BOOK_SHOWCASE_START -->
+## [Visual Animation Tutorial · آموزش انیمیشن سازی تصویری](https://github.com/FarlandGame/Visual-Animation-Tutorial)
 
-<!-- LINKS_HUB_START -->
-<p align="center"><a href="https://farlandgame.github.io/Personal-Portfolio/links/?lang=ja"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/links.svg" width="720" alt="すべてのリンク · 動くカードとサウンド設定"></a></p>
+<!-- PLAYFUL_BOOK_START -->
+> 棒人間だって、かっこよく登場したい！まずは最初のポーズから、次は自分だけの小さなシーンへ。📚🎬
+<!-- PLAYFUL_BOOK_END -->
 
-[🔗 すべてのリンク · 動くカードとサウンド設定](https://farlandgame.github.io/Personal-Portfolio/links/?lang=ja)
-<!-- LINKS_HUB_END -->
+**双子の兄弟 Bardiya Alizadeh（Kabir）· Farland_game と Armiya Alizadeh（Kabir）· ArmiyaFbix による、図解アニメーション入門書のプロジェクトです。**
 
-<!-- PLAYFUL_ABOUT_START -->
-**お決まりの自己紹介 🎤**
+キャラクターが初めて手を振る動きから、自分だけの短いシーンへ。この **77 ページのペルシア語のガイド**は、画面写真、操作箇所の印、実践的な練習を通して制作を身近にします。実践の中心はスマートフォンの **Stick Nodes**。キャラクターや背景の読み込み、ポーズ、タイミングとトゥイーン、カメラ操作、再利用できるエフェクト、場面の構成を学び、最後に編集と音の追加を短く紹介します。
 
-> My name is Bardiya Kabir — Mr. King of Gods. But you can call me Farland_game.
+本書の良さは、見ることと実際に作ることのつながりです。親しみやすい小さなレッスンが初心者の次の一歩を示し、キャラクター作りやカメラ、一括移動の工夫が自分らしい表現へつながります。6 章を通して、歴史や表現形式の簡単な紹介から、創作の幅を広げる 2D の制作へ進みます。
 
-## Kabir と呼んでください 😎
+**ペルシア語の紙版：** [Motekhassesan Publishing](https://shop.motekhassesan.com/product/آموزش-انیمیشن-سازی-تصویری/) · [Digikala](https://www.digikala.com/product/dkp-20238095/)。**ペルシア語の電子版：** [Taaghche](https://taaghche.com/book/235981/آموزش-انیمیشن-سازی-تصویری)。ISBN **978-622-449-026-1**。
 
-本名は **Bardiya Alizadeh**。**Kabir** は自分で選んだ呼び名、**Farland_game** は創作活動の名前です。目標は大きく。記憶に残る作品を作り、自分の名前を築き、アイデアを形にするクリエイティブなチームを率いたいと思っています。
+ペルシア語版の表紙と現在の書誌情報には Bardiya の名前が掲載されています。このポートフォリオでは Armiya の貢献と共同の英語版も紹介しています。**黄色い表紙の英語版 Visual Animation Tutorial は Amazon で刊行予定です。公開後に購入リンクを追加します。**
 
-始まりは 6 歳ごろ、双子の兄弟 **Armiya** と叔母のスマートフォンやノートパソコンを触っていたころです。Minecraft をきっかけにゲーム制作を夢見ました。限られた機材でできることを探し、**スマートフォンの Stick Nodes でアニメーション制作**へ。15 歳ごろに自分のノートパソコンを手に入れ、プログラミング、**Blender**、**After Effects**、友人とのより大きな制作へと進みました。
+[詳しい紹介・表紙・内容サンプルを見る](https://github.com/FarlandGame/Visual-Animation-Tutorial) · [Armiya の YouTube](https://www.youtube.com/@ArmiyaFabix)
 
-親しみやすく、向上心が強く、競争も好き。共通のプロジェクトに向けて人をまとめることを楽しんでいます。**Better Call Saul の Saul Goodman** からは、自信、機転、話す力に刺激を受けました。長期的には **日本でアニメーションを学ぶこと**から始め、教える機会を持ち、**専門分野ごとの拠点を持つ国際的なアニメーションスタジオ**、さらにゲームスタジオへと夢を広げています。🇯🇵🎬
+**本の紹介ページの言語（18）：**
 
-> クエスト一覧：アニメーション、プログラミング、本、チーム……どうやら「新しいクエストを受ける」ボタンは絶好調です。🎮🔥
+[English](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/README.md) · [日本語](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ja.md) · [فارسی](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.fa.md) · [Deutsch](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.de.md) · [Français](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.fr.md) · [Español](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.es.md) · [Português (Brasil)](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.pt-BR.md) · [Italiano](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.it.md) · [Nederlands](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.nl.md) · [Polski](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.pl.md) · [Українська](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.uk.md) · [Türkçe](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.tr.md) · [Русский](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ru.md) · [简体中文](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.zh-CN.md) · [繁體中文](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.zh-TW.md) · [한국어](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ko.md) · [हिन्दी](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.hi.md) · [Bahasa Indonesia](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.id.md)
 
-[私の歩みを読む — 18 言語で紹介](https://github.com/FarlandGame/FarlandGame/blob/main/docs/story.ja.md)
+<!-- BOOK_RECOGNITION_START -->
+### 書籍執筆への表彰 🏅
 
-### ファンアート、ぜひ見てみたいです！🎨🔥
+Visual Animation Tutorial の執筆に対し、マラーゲの教育行政機関から感謝状をいただきました。撮影した感謝状には Bardiya Alizadeh の名前と、太陽ヒジュラ暦 1404/09/09 の日付が記載されています。
 
-**私の Minecraft や Roblox のアバター**、または **私自身**の似顔絵やカリカチュアを、皆さんのスタイルで描いてもらえたらうれしいです。面白くても、かっこよくても、ドラマチックでも大歓迎。**Pinterest などのプラットフォーム**で公開するときは、**Farland_game** の名前と [私のポートフォリオ](https://github.com/FarlandGame) を添えて、絵のきっかけになったクリエイターへたどれるようにしてください。皆さんらしさが見たいので、自由なアレンジを加えてみてください！😎
+> 最初のアニメーションの 1 コマから、本の執筆へ。そしてクエストログに感謝状が加わりました。📚✨
 
-[描いてくれる方へのキャラクター資料 🎨](https://github.com/FarlandGame/FarlandGame/blob/main/docs/story.ja.md#fan-art) · [私の Roblox プロフィール](https://www.roblox.com/users/7889384276/profile)
-
-*出会いには「Dorood」、また会う日まで「Bedrood」。私流のこんにちはとさようならです。👋*
-
-<!-- PLAYFUL_ABOUT_END -->
-
-<!-- PERSONAL_SHOWCASE_START -->
-## 私の物語 — Farland_gameの素顔、Kabir 📸🎬
-
-Bardiya Alizadeh、愛称Kabir、活動名Farland_gameです。このアーカイブには、提供した画像134点と動画12本を収録しています。子どもの頃の思い出、家族や友人との時間、本に関する写真、ポートレートの編集作品、制作中のMinecraftストーリーサーバープロジェクトTHE APEXの作品をまとめました。11.67秒のMinecraft風アニメーションも含まれています。
-
-> クエスト一覧に、ついにコントローラーを持っている本人も登場！ 🎮📸
-
-<p><a href="https://farlandgame.github.io/Personal-Portfolio/?lang=ja"><img src="https://raw.githubusercontent.com/FarlandGame/Personal-Portfolio/main/images/personal-057.jpg" width="230" alt="Book memories"></a> <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/assets/section-covers/the-apex-color.png"><img src="https://raw.githubusercontent.com/FarlandGame/Animation-Portfolio/main/assets/section-covers/the-apex-color.png" width="230" alt="THE APEX カラーポスター"></a> <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/assets/section-covers/the-apex-neon.png"><img src="https://raw.githubusercontent.com/FarlandGame/Animation-Portfolio/main/assets/section-covers/the-apex-neon.png" width="230" alt="THE APEX ネオンポスター"></a></p>
-
-[画像134点すべて](https://github.com/FarlandGame/Personal-Portfolio/blob/main/gallery/ja/all.md) · [▶ 動画と編集作品](https://farlandgame.github.io/Personal-Portfolio/?lang=ja) · [私の物語 — Farland_gameの素顔、Kabir](https://github.com/FarlandGame/Personal-Portfolio/blob/main/docs/README.ja.md)
-<!-- PERSONAL_SHOWCASE_END -->
-
-<!-- MUSIC_SHOWCASE_START -->
-## 音楽とカバーアート 🎧🎵
-
-日本語とペルシャ語による2つのAI活用音楽プロジェクト。制作・ディレクションはBardiya Alizadeh（Kabir）、活動名Farland_game。
-
-> クエスト一覧に、ついにサウンドトラックが。アニメ制作とコーディングにもBGMが必要だったみたいです！ 🎮🎵
-
-<p><a href="https://farlandgame.github.io/Music-Portfolio/#come-rain"><img src="https://raw.githubusercontent.com/FarlandGame/Music-Portfolio/main/covers/come-rain.png" width="300" alt="Come, Rain — Farland_game"></a> <a href="https://farlandgame.github.io/Music-Portfolio/#times-wheel-turns-back"><img src="https://raw.githubusercontent.com/FarlandGame/Music-Portfolio/main/covers/times-wheel-turns-back.png" width="300" alt="Time’s Wheel Turns Back — Farland_game"></a></p>
-
-**[雨よ来い · Come, Rain](https://farlandgame.github.io/Music-Portfolio/#come-rain)**
-
-**[چرخ زمان بازمیگردد · Time’s Wheel Turns Back](https://farlandgame.github.io/Music-Portfolio/#times-wheel-turns-back)**
-
-アイデア：Claude → 歌詞：ChatGPT → 音楽制作：Suno → 音声抽出：InShot → カバー制作：PhotoshopとAI。本人によると、両曲は自身のSoundCloudでも公開されています。
-
-[▶ 2曲を聴く](https://farlandgame.github.io/Music-Portfolio/) · [音楽とカバーアート](https://github.com/FarlandGame/Music-Portfolio/blob/main/docs/README.ja.md) · [SoundCloud](https://soundcloud.com/bardiya-kabir-798008614)
-<!-- MUSIC_SHOWCASE_END -->
-
-<!-- CREDENTIALS_SHOWCASE_START -->
-## 画面の外でも：スピーチと水泳 🎤🏊
-
-創作だけが私の練習の場ではありません。ここでは、スピーチ講座の修了記録、水泳関連の参加証明書、そして大会についての私自身の記憶を紹介します。
-
-### [スピーチとプレゼンテーション 🎤](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/public-speaking.ja.md)
-
-**スピーチ講座 · 30時間 · 100/100点**
-
-<a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/speaking-sticker.svg"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/speaking-sticker.svg" width="65" alt=""></a>
-
-<!-- DOCUMENT_PAIR_SPEAKING_START -->
+<!-- DOCUMENT_PAIR_BOOK_START -->
 <table>
 <tr><th>原本の閲覧用画像</th><th>非公式の日本語訳</th></tr>
-<tr><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/source-public-redacted.png"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/preview-public-redacted.jpg" width="300" alt="原本の閲覧用画像"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/speaking-translation.ja.png"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/speaking-translation.ja.png" width="300" alt="非公式の日本語訳"></a></td></tr>
+<tr><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/certificate-cleaned.jpg"><img src="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/certificate-cleaned.jpg" width="300" alt="原本の閲覧用画像"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/book-translation.ja.png"><img src="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/book-translation.ja.png" width="300" alt="非公式の日本語訳"></a></td></tr>
 </table>
-<!-- DOCUMENT_PAIR_SPEAKING_END -->
+<!-- DOCUMENT_PAIR_BOOK_END -->
 
-### [水泳と大会での経験 🏊](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/swimming.ja.md)
+[感謝状と翻訳を読む](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/recognition.ja.md) · [元の写真](https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/certificate-original.jpg) · [非公式の日本語訳](https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/book-translation.ja.png)
+<!-- BOOK_RECOGNITION_END -->
 
-**水泳・ライフセービングの参加記録**
-
-MaraghehのRasad Poolで行われた水泳大会で1位になったと記憶しています。大会の日付、泳法、距離、年齢区分は覚えていません。写真の二つの証明書には順位が書かれていないため、この記憶を、それらの書類で証明された順位としては扱っていません。
-
-<a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming-sticker.svg"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming-sticker.svg" width="65" alt=""></a>
-
-<!-- DOCUMENT_PAIR_FESTIVAL_START -->
-<table>
-<tr><th>原本の閲覧用画像</th><th>非公式の日本語訳</th></tr>
-<tr><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-viewing-copy.jpg"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-viewing-copy.jpg" width="300" alt="原本の閲覧用画像"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-translation.ja.png"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-translation.ja.png" width="300" alt="非公式の日本語訳"></a></td></tr>
-</table>
-<!-- DOCUMENT_PAIR_FESTIVAL_END -->
-
-[スピーチとプレゼンテーション 🎤](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/public-speaking.ja.md) · [水泳と大会での経験 🏊](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/swimming.ja.md)
-<!-- CREDENTIALS_SHOWCASE_END -->
-
-## 作品紹介
-
-<!-- GOLDBRAIN_SHOWCASE_START -->
-### [GoldBrain 🧠✨](https://github.com/FarlandGame/GoldBrain)
-
-**7か月の学びと、大きな構想から生まれた金融情報分析の実験。未完成のプロジェクトを、次の開発者へ。**
-
-**Bardiya Alizadeh（Kabir）· Farland_game** と、双子の兄弟 **Armiya Alizadeh（Kabir）· ArmiyaFbix** の共同制作です。私はプログラミング経験が少ない状態から始め、試行錯誤、オンライン資料、AIの支援を通じて学びました。アニメーションを使った Flutter の画面と Python/FastAPI のバックエンドを組み合わせ、市場データ、ニュース、研究用の予測、模擬取引APIを実装しています。
-
-より大きな Windows/Android 向け構想では、短期・長期の予測と、利用者が指定した予算による Wallex の自動取引を目指していました。しかし、インフラ要件、費用、複雑さ、金融リスクを理由に、その全体構想の追求を中断しました。**最終的な予測システムと実資金での取引は、完成・検証に至っていません。** 作業を学んだり引き継いだりしたい方のために、ソース、現状の記録、開発継続ガイドを残しています。
-
-> 頭脳には大きな計画がありました。インフラの請求書にも、独自の計画があったようです。🧠🧾😅
-
-<p><a href="https://github.com/FarlandGame/GoldBrain"><img src="https://raw.githubusercontent.com/FarlandGame/GoldBrain/main/assets/historical-promo-poster.png" width="640" alt="GoldBrainの過去の宣伝ポスター。当初の構想であり、現在の動作確認済みリリースではありません"></a></p>
-
-*過去の宣伝ポスターです。当初の構想を示すもので、現在の動作確認済みリリースを表すものではありません。*
-
-[ソースと制作の経緯](https://github.com/FarlandGame/GoldBrain/blob/main/docs/README.ja.md) · [開発継続ガイド](https://github.com/FarlandGame/GoldBrain/blob/main/docs/CONTINUING.md) · [現在の状況](https://github.com/FarlandGame/GoldBrain/blob/main/docs/CURRENT_STATUS.md) · [English](https://github.com/FarlandGame/GoldBrain/blob/main/README.md) · [فارسی](https://github.com/FarlandGame/GoldBrain/blob/main/docs/README.fa.md) · [日本語](https://github.com/FarlandGame/GoldBrain/blob/main/docs/README.ja.md)
-<!-- GOLDBRAIN_SHOWCASE_END -->
+<!-- BOOK_SHOWCASE_END -->
 
 <!-- ANIMATION_SHOWCASE_START -->
-### [アニメーションとビジュアルのポートフォリオ](https://github.com/FarlandGame/Animation-Portfolio)
+## [アニメーションとビジュアルのポートフォリオ](https://github.com/FarlandGame/Animation-Portfolio)
 
 <!-- PLAYFUL_ANIMATION_START -->
 > ブロック風のキャラクター、大きなアイデア。そしてアニメーター共通のサブクエスト――レンダリング待ち。🎬🍿
@@ -223,49 +175,13 @@ Bardiya Alizadeh（Kabir／Farland_game）がデザインした自分のキャ�
 
 <!-- ANIMATION_SHOWCASE_END -->
 
-<!-- BOOK_SHOWCASE_START -->
-### [Visual Animation Tutorial · آموزش انیمیشن سازی تصویری](https://github.com/FarlandGame/Visual-Animation-Tutorial)
+<!-- BLENDER_SOURCES_START -->
 
-<!-- PLAYFUL_BOOK_START -->
-> 棒人間だって、かっこよく登場したい！まずは最初のポーズから、次は自分だけの小さなシーンへ。📚🎬
-<!-- PLAYFUL_BOOK_END -->
+### [Blender制作アーカイブ・28項目／25件の制作ファイル配布 🎬📂](https://github.com/FarlandGame/Animation-Portfolio/blob/main/sources/blender/ja/index.md)
 
-<p align="center"><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial"><img src="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/persian-cover.jpg" width="240" alt="Visual Animation Tutorial ペルシア語版の紫色の表紙"></a></p>
+<!-- BLENDER_SOURCES_END -->
 
-**双子の兄弟 Bardiya Alizadeh（Kabir）· Farland_game と Armiya Alizadeh（Kabir）· ArmiyaFbix による、図解アニメーション入門書のプロジェクトです。**
-
-キャラクターが初めて手を振る動きから、自分だけの短いシーンへ。この **77 ページのペルシア語のガイド**は、画面写真、操作箇所の印、実践的な練習を通して制作を身近にします。実践の中心はスマートフォンの **Stick Nodes**。キャラクターや背景の読み込み、ポーズ、タイミングとトゥイーン、カメラ操作、再利用できるエフェクト、場面の構成を学び、最後に編集と音の追加を短く紹介します。
-
-本書の良さは、見ることと実際に作ることのつながりです。親しみやすい小さなレッスンが初心者の次の一歩を示し、キャラクター作りやカメラ、一括移動の工夫が自分らしい表現へつながります。6 章を通して、歴史や表現形式の簡単な紹介から、創作の幅を広げる 2D の制作へ進みます。
-
-**ペルシア語の紙版：** [Motekhassesan Publishing](https://shop.motekhassesan.com/product/آموزش-انیمیشن-سازی-تصویری/) · [Digikala](https://www.digikala.com/product/dkp-20238095/)。**ペルシア語の電子版：** [Taaghche](https://taaghche.com/book/235981/آموزش-انیمیشن-سازی-تصویری)。ISBN **978-622-449-026-1**。
-
-ペルシア語版の表紙と現在の書誌情報には Bardiya の名前が掲載されています。このポートフォリオでは Armiya の貢献と共同の英語版も紹介しています。**黄色い表紙の英語版 Visual Animation Tutorial は Amazon で刊行予定です。公開後に購入リンクを追加します。**
-
-[詳しい紹介・表紙・内容サンプルを見る](https://github.com/FarlandGame/Visual-Animation-Tutorial) · [Armiya の YouTube](https://www.youtube.com/@ArmiyaFabix)
-
-**本の紹介ページの言語（18）：**
-
-[English](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/README.md) · [日本語](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ja.md) · [فارسی](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.fa.md) · [Deutsch](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.de.md) · [Français](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.fr.md) · [Español](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.es.md) · [Português (Brasil)](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.pt-BR.md) · [Italiano](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.it.md) · [Nederlands](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.nl.md) · [Polski](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.pl.md) · [Українська](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.uk.md) · [Türkçe](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.tr.md) · [Русский](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ru.md) · [简体中文](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.zh-CN.md) · [繁體中文](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.zh-TW.md) · [한국어](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ko.md) · [हिन्दी](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.hi.md) · [Bahasa Indonesia](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.id.md)
-
-<!-- BOOK_RECOGNITION_START -->
-#### 書籍執筆への表彰 🏅
-
-Visual Animation Tutorial の執筆に対し、マラーゲの教育行政機関から感謝状をいただきました。撮影した感謝状には Bardiya Alizadeh の名前と、太陽ヒジュラ暦 1404/09/09 の日付が記載されています。
-
-> 最初のアニメーションの 1 コマから、本の執筆へ。そしてクエストログに感謝状が加わりました。📚✨
-
-<!-- DOCUMENT_PAIR_BOOK_START -->
-<table>
-<tr><th>原本の閲覧用画像</th><th>非公式の日本語訳</th></tr>
-<tr><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/certificate-cleaned.jpg"><img src="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/certificate-cleaned.jpg" width="300" alt="原本の閲覧用画像"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/book-translation.ja.png"><img src="https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/book-translation.ja.png" width="300" alt="非公式の日本語訳"></a></td></tr>
-</table>
-<!-- DOCUMENT_PAIR_BOOK_END -->
-
-[感謝状と翻訳を読む](https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/recognition.ja.md) · [元の写真](https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/certificate-original.jpg) · [非公式の日本語訳](https://raw.githubusercontent.com/FarlandGame/Visual-Animation-Tutorial/main/assets/recognition/book-translation.ja.png)
-<!-- BOOK_RECOGNITION_END -->
-
-<!-- BOOK_SHOWCASE_END -->
+## MinecraftとWindowsツール
 
 ### [Vexland_Manhunt](https://github.com/FarlandGame/Vexland_Manhunt)
 
@@ -382,6 +298,123 @@ Farland_autcliker は、**Bardiya Alizadeh（Kabir）／活動名 Farland_game**
 公開 ZIP には実行ファイル、ソースコード、画面のプレビュー、英語・日本語・ペルシャ語の説明が入っています。展開後に `Farland-Auto-Clicker/dist/Farland Auto Clicker.exe` を開けば使え、実行ファイル版には Python の別途インストールは必要ありません。ソースコードの対象は Windows 10 または 11 と Python 3.10 以降で、Tkinter と Windows API を使用しています。リポジトリには、クリックを模擬して実行する 6 件のテストもあります。スケジューリング、左右の同時処理、取り消し、ホットキー、注入された入力の除外を確認します。
 
 **使用技術：** Python · Tkinter · Windows API · PyInstaller
+
+<!-- GOLDBRAIN_SHOWCASE_START -->
+## [GoldBrain 🧠✨](https://github.com/FarlandGame/GoldBrain)
+
+**7か月の学びと、大きな構想から生まれた金融情報分析の実験。未完成のプロジェクトを、次の開発者へ。**
+
+**Bardiya Alizadeh（Kabir）· Farland_game** と、双子の兄弟 **Armiya Alizadeh（Kabir）· ArmiyaFbix** の共同制作です。私はプログラミング経験が少ない状態から始め、試行錯誤、オンライン資料、AIの支援を通じて学びました。アニメーションを使った Flutter の画面と Python/FastAPI のバックエンドを組み合わせ、市場データ、ニュース、研究用の予測、模擬取引APIを実装しています。
+
+より大きな Windows/Android 向け構想では、短期・長期の予測と、利用者が指定した予算による Wallex の自動取引を目指していました。しかし、インフラ要件、費用、複雑さ、金融リスクを理由に、その全体構想の追求を中断しました。**最終的な予測システムと実資金での取引は、完成・検証に至っていません。** 作業を学んだり引き継いだりしたい方のために、ソース、現状の記録、開発継続ガイドを残しています。
+
+> 頭脳には大きな計画がありました。インフラの請求書にも、独自の計画があったようです。🧠🧾😅
+
+<p><a href="https://github.com/FarlandGame/GoldBrain"><img src="https://raw.githubusercontent.com/FarlandGame/GoldBrain/main/assets/historical-promo-poster.png" width="640" alt="GoldBrainの過去の宣伝ポスター。当初の構想であり、現在の動作確認済みリリースではありません"></a></p>
+
+*過去の宣伝ポスターです。当初の構想を示すもので、現在の動作確認済みリリースを表すものではありません。*
+
+[ソースと制作の経緯](https://github.com/FarlandGame/GoldBrain/blob/main/docs/README.ja.md) · [開発継続ガイド](https://github.com/FarlandGame/GoldBrain/blob/main/docs/CONTINUING.md) · [現在の状況](https://github.com/FarlandGame/GoldBrain/blob/main/docs/CURRENT_STATUS.md) · [English](https://github.com/FarlandGame/GoldBrain/blob/main/README.md) · [فارسی](https://github.com/FarlandGame/GoldBrain/blob/main/docs/README.fa.md) · [日本語](https://github.com/FarlandGame/GoldBrain/blob/main/docs/README.ja.md)
+<!-- GOLDBRAIN_SHOWCASE_END -->
+
+<!-- CREDENTIALS_SHOWCASE_START -->
+## 画面の外でも：スピーチと水泳 🎤🏊
+
+創作だけが私の練習の場ではありません。ここでは、スピーチ講座の修了記録、水泳関連の参加証明書、そして大会についての私自身の記憶を紹介します。
+
+### [スピーチとプレゼンテーション 🎤](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/public-speaking.ja.md)
+
+**スピーチ講座 · 30時間 · 100/100点**
+
+<a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/speaking-sticker.svg"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/speaking-sticker.svg" width="65" alt=""></a>
+
+<!-- DOCUMENT_PAIR_SPEAKING_START -->
+<table>
+<tr><th>原本の閲覧用画像</th><th>非公式の日本語訳</th></tr>
+<tr><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/source-public-redacted.png"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/preview-public-redacted.jpg" width="300" alt="原本の閲覧用画像"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/speaking-translation.ja.png"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/public-speaking/speaking-translation.ja.png" width="300" alt="非公式の日本語訳"></a></td></tr>
+</table>
+<!-- DOCUMENT_PAIR_SPEAKING_END -->
+
+### [水泳と大会での経験 🏊](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/swimming.ja.md)
+
+**水泳・ライフセービングの参加記録**
+
+MaraghehのRasad Poolで行われた水泳大会で1位になったと記憶しています。大会の日付、泳法、距離、年齢区分は覚えていません。写真の二つの証明書には順位が書かれていないため、この記憶を、それらの書類で証明された順位としては扱っていません。
+
+<a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming-sticker.svg"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming-sticker.svg" width="65" alt=""></a>
+
+<!-- DOCUMENT_PAIR_FESTIVAL_START -->
+<table>
+<tr><th>原本の閲覧用画像</th><th>非公式の日本語訳</th></tr>
+<tr><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-viewing-copy.jpg"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-viewing-copy.jpg" width="300" alt="原本の閲覧用画像"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-translation.ja.png"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/credentials/swimming/festival-translation.ja.png" width="300" alt="非公式の日本語訳"></a></td></tr>
+</table>
+<!-- DOCUMENT_PAIR_FESTIVAL_END -->
+
+[スピーチとプレゼンテーション 🎤](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/public-speaking.ja.md) · [水泳と大会での経験 🏊](https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/swimming.ja.md)
+<!-- CREDENTIALS_SHOWCASE_END -->
+
+<!-- PERSONAL_SHOWCASE_START -->
+## 私の物語 — Farland_gameの素顔、Kabir 📸🎬
+
+Bardiya Alizadeh、愛称Kabir、活動名Farland_gameです。このアーカイブには、提供した画像134点と動画12本を収録しています。子どもの頃の思い出、家族や友人との時間、本に関する写真、ポートレートの編集作品、制作中のMinecraftストーリーサーバープロジェクトTHE APEXの作品をまとめました。11.67秒のMinecraft風アニメーションも含まれています。
+
+> クエスト一覧に、ついにコントローラーを持っている本人も登場！ 🎮📸
+
+<p><a href="https://farlandgame.github.io/Personal-Portfolio/?lang=ja"><img src="https://raw.githubusercontent.com/FarlandGame/Personal-Portfolio/main/images/personal-057.jpg" width="230" alt="Book memories"></a> <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/assets/section-covers/the-apex-color.png"><img src="https://raw.githubusercontent.com/FarlandGame/Animation-Portfolio/main/assets/section-covers/the-apex-color.png" width="230" alt="THE APEX カラーポスター"></a> <a href="https://github.com/FarlandGame/Animation-Portfolio/blob/main/assets/section-covers/the-apex-neon.png"><img src="https://raw.githubusercontent.com/FarlandGame/Animation-Portfolio/main/assets/section-covers/the-apex-neon.png" width="230" alt="THE APEX ネオンポスター"></a></p>
+
+[画像134点すべて](https://github.com/FarlandGame/Personal-Portfolio/blob/main/gallery/ja/all.md) · [▶ 動画と編集作品](https://farlandgame.github.io/Personal-Portfolio/?lang=ja) · [私の物語 — Farland_gameの素顔、Kabir](https://github.com/FarlandGame/Personal-Portfolio/blob/main/docs/README.ja.md)
+<!-- PERSONAL_SHOWCASE_END -->
+
+<!-- MUSIC_SHOWCASE_START -->
+## 音楽とカバーアート 🎧🎵
+
+日本語とペルシャ語による2つのAI活用音楽プロジェクト。制作・ディレクションはBardiya Alizadeh（Kabir）、活動名Farland_game。
+
+> クエスト一覧に、ついにサウンドトラックが。アニメ制作とコーディングにもBGMが必要だったみたいです！ 🎮🎵
+
+<p><a href="https://farlandgame.github.io/Music-Portfolio/#come-rain"><img src="https://raw.githubusercontent.com/FarlandGame/Music-Portfolio/main/covers/come-rain.png" width="300" alt="Come, Rain — Farland_game"></a> <a href="https://farlandgame.github.io/Music-Portfolio/#times-wheel-turns-back"><img src="https://raw.githubusercontent.com/FarlandGame/Music-Portfolio/main/covers/times-wheel-turns-back.png" width="300" alt="Time’s Wheel Turns Back — Farland_game"></a></p>
+
+**[雨よ来い · Come, Rain](https://farlandgame.github.io/Music-Portfolio/#come-rain)**
+
+**[چرخ زمان بازمیگردد · Time’s Wheel Turns Back](https://farlandgame.github.io/Music-Portfolio/#times-wheel-turns-back)**
+
+アイデア：Claude → 歌詞：ChatGPT → 音楽制作：Suno → 音声抽出：InShot → カバー制作：PhotoshopとAI。本人によると、両曲は自身のSoundCloudでも公開されています。
+
+[▶ 2曲を聴く](https://farlandgame.github.io/Music-Portfolio/) · [音楽とカバーアート](https://github.com/FarlandGame/Music-Portfolio/blob/main/docs/README.ja.md) · [SoundCloud](https://soundcloud.com/bardiya-kabir-798008614)
+<!-- MUSIC_SHOWCASE_END -->
+
+<!-- PLAYFUL_ABOUT_START -->
+**お決まりの自己紹介 🎤**
+
+> My name is Bardiya Kabir — Mr. King of Gods. But you can call me Farland_game.
+
+## Kabir と呼んでください 😎
+
+本名は **Bardiya Alizadeh**。**Kabir** は自分で選んだ呼び名、**Farland_game** は創作活動の名前です。目標は大きく。記憶に残る作品を作り、自分の名前を築き、アイデアを形にするクリエイティブなチームを率いたいと思っています。
+
+始まりは 6 歳ごろ、双子の兄弟 **Armiya** と叔母のスマートフォンやノートパソコンを触っていたころです。Minecraft をきっかけにゲーム制作を夢見ました。限られた機材でできることを探し、**スマートフォンの Stick Nodes でアニメーション制作**へ。15 歳ごろに自分のノートパソコンを手に入れ、プログラミング、**Blender**、**After Effects**、友人とのより大きな制作へと進みました。
+
+親しみやすく、向上心が強く、競争も好き。共通のプロジェクトに向けて人をまとめることを楽しんでいます。**Better Call Saul の Saul Goodman** からは、自信、機転、話す力に刺激を受けました。長期的には **日本でアニメーションを学ぶこと**から始め、教える機会を持ち、**専門分野ごとの拠点を持つ国際的なアニメーションスタジオ**、さらにゲームスタジオへと夢を広げています。🇯🇵🎬
+
+> クエスト一覧：アニメーション、プログラミング、本、チーム……どうやら「新しいクエストを受ける」ボタンは絶好調です。🎮🔥
+
+[私の歩みを読む — 18 言語で紹介](https://github.com/FarlandGame/FarlandGame/blob/main/docs/story.ja.md)
+
+### ファンアート、ぜひ見てみたいです！🎨🔥
+
+**私の Minecraft や Roblox のアバター**、または **私自身**の似顔絵やカリカチュアを、皆さんのスタイルで描いてもらえたらうれしいです。面白くても、かっこよくても、ドラマチックでも大歓迎。**Pinterest などのプラットフォーム**で公開するときは、**Farland_game** の名前と [私のポートフォリオ](https://github.com/FarlandGame) を添えて、絵のきっかけになったクリエイターへたどれるようにしてください。皆さんらしさが見たいので、自由なアレンジを加えてみてください！😎
+
+[描いてくれる方へのキャラクター資料 🎨](https://github.com/FarlandGame/FarlandGame/blob/main/docs/story.ja.md#fan-art) · [私の Roblox プロフィール](https://www.roblox.com/users/7889384276/profile)
+
+*出会いには「Dorood」、また会う日まで「Bedrood」。私流のこんにちはとさようならです。👋*
+
+<!-- PLAYFUL_ABOUT_END -->
+
+<!-- LINKS_HUB_START -->
+<p align="center"><a href="https://farlandgame.github.io/Personal-Portfolio/links/?lang=ja"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/links.svg" width="720" alt="すべてのリンク · 動くカードとサウンド設定"></a></p>
+
+[🔗 すべてのリンク · 動くカードとサウンド設定](https://farlandgame.github.io/Personal-Portfolio/links/?lang=ja)
+<!-- LINKS_HUB_END -->
 
 ## リンク
 
