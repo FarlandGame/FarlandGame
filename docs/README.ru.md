@@ -17,7 +17,7 @@
 | <a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/ru.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ru/rokhdesk.svg" width="350" alt="RokhDesk · Android-приложение"></a><br><a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/ru.md">RokhDesk · Android-приложение</a> | <a href="https://github.com/FarlandGame/Farland_autcliker/blob/main/docs/README.ru.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ru/autoclicker.svg" width="350" alt="Farland_autcliker"></a><br><a href="https://github.com/FarlandGame/Farland_autcliker/blob/main/docs/README.ru.md">Farland_autcliker</a> |
 | <a href="https://github.com/FarlandGame/Vexland_Manhunt/blob/main/docs/README.ru.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ru/manhunt.svg" width="350" alt="Vexland_Manhunt"></a><br><a href="https://github.com/FarlandGame/Vexland_Manhunt/blob/main/docs/README.ru.md">Vexland_Manhunt</a> | <a href="https://github.com/FarlandGame/GoldBrain/blob/main/docs/README.ru.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ru/goldbrain.svg" width="350" alt="GoldBrain · архив исходников"></a><br><a href="https://github.com/FarlandGame/GoldBrain/blob/main/docs/README.ru.md">GoldBrain · архив исходников</a> |
 | <a href="https://farlandgame.github.io/Music-Portfolio/?lang=ru"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ru/music.svg" width="350" alt="Музыка · персидский и японский"></a><br><a href="https://farlandgame.github.io/Music-Portfolio/?lang=ru">Музыка · персидский и японский</a> | <a href="https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ru.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ru/book.svg" width="350" alt="Visual Animation Tutorial · книга"></a><br><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial/blob/main/docs/README.ru.md">Visual Animation Tutorial · книга</a> |
-| <a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.ru.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ru/credentials.svg" width="350" alt="Документы · речь и плавание"></a><br><a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.ru.md">Документы · речь и плавание</a> | <a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/ru.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ru/office.svg" width="350" alt="Office · проектирование Word"></a><br><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/ru.md">Office · проектирование Word</a> |
+| <a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.ru.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ru/credentials.svg" width="350" alt="Документы · речь и плавание"></a><br><a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.ru.md">Документы · речь и плавание</a> | <a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/docs/README.ru.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ru/office.svg" alt="Office · Word и PowerPoint" width="350"></a><br><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/docs/README.ru.md">Office · Word и PowerPoint</a> |
 <!-- PORTFOLIO_DIRECTORY_END -->
 
 ## Приложения и продукты
@@ -33,7 +33,7 @@
 
 <!-- OFFICE_SHOWCASE_START -->
 
-## [Office и проектирование документов](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/ru.md)
+## [Office и проектирование документов](https://github.com/FarlandGame/Office-Portfolio/blob/main/docs/README.ru.md)
 
 [![NOVA TECH](https://raw.githubusercontent.com/FarlandGame/Office-Portfolio/main/assets/nova-tech/promotion/ru/cover.png)](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/ru.md)
 
@@ -44,6 +44,8 @@
 Компания NOVA TECH, её руководители и все показатели вымышлены. Это учебный портфолио-проект, а не заказ реальной компании и не подтверждение коммерческих результатов.
 
 [NOVA TECH · отчёт для дальнейшего редактирования](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/ru.md) · [Полный исходный комплект · ZIP · 6,80 МБ](https://github.com/FarlandGame/Office-Portfolio/releases/download/nova-tech-2026-v4/NOVA_TECH_2026_FINAL.zip)
+
+[Презентации PowerPoint 🎞️](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/powerpoint/ru.md)
 
 <!-- OFFICE_SHOWCASE_END -->
 

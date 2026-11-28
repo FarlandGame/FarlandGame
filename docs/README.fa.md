@@ -23,7 +23,7 @@
 | <a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/fa.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/fa/rokhdesk.svg" width="350" alt="رخ‌دسک · مدیریت آرایشگاه در اندروید"></a><br><a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/fa.md">رخ‌دسک · مدیریت آرایشگاه در اندروید</a> | <a href="https://github.com/FarlandGame/Farland_autcliker"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/fa/autoclicker.svg" width="350" alt="برنامهٔ Farland_autcliker"></a><br><a href="https://github.com/FarlandGame/Farland_autcliker">برنامهٔ Farland_autcliker</a> |
 | <a href="https://github.com/FarlandGame/Vexland_Manhunt"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/fa/manhunt.svg" width="350" alt="پلاگین Vexland_Manhunt"></a><br><a href="https://github.com/FarlandGame/Vexland_Manhunt">پلاگین Vexland_Manhunt</a> | <a href="https://github.com/FarlandGame/GoldBrain"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/fa/goldbrain.svg" width="350" alt="GoldBrain · کد آرشیوشده"></a><br><a href="https://github.com/FarlandGame/GoldBrain">GoldBrain · کد آرشیوشده</a> |
 | <a href="https://farlandgame.github.io/Music-Portfolio/?lang=fa"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/fa/music.svg" width="350" alt="موسیقی · فارسی و ژاپنی"></a><br><a href="https://farlandgame.github.io/Music-Portfolio/?lang=fa">موسیقی · فارسی و ژاپنی</a> | <a href="https://github.com/FarlandGame/Visual-Animation-Tutorial"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/fa/book.svg" width="350" alt="کتاب آموزش انیمیشن‌سازی تصویری"></a><br><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial">کتاب آموزش انیمیشن‌سازی تصویری</a> |
-| <a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.fa.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/fa/credentials.svg" width="350" alt="مدارک · فن بیان و شنا"></a><br><a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.fa.md">مدارک · فن بیان و شنا</a> | <a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/fa.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/fa/office.svg" width="350" alt="آفیس · طراحی و مهندسی Word"></a><br><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/fa.md">آفیس · طراحی و مهندسی Word</a> |
+| <a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.fa.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/fa/credentials.svg" width="350" alt="مدارک · فن بیان و شنا"></a><br><a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.fa.md">مدارک · فن بیان و شنا</a> | <a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/docs/README.fa.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/fa/office.svg" alt="آفیس · ورد و پاورپوینت" width="350"></a><br><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/docs/README.fa.md">آفیس · ورد و پاورپوینت</a> |
 
 <!-- PORTFOLIO_DIRECTORY_END -->
 
@@ -41,7 +41,7 @@
 
 <!-- OFFICE_SHOWCASE_START -->
 
-## [آفیس و مهندسی اسناد](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/fa.md)
+## [آفیس و مهندسی اسناد](https://github.com/FarlandGame/Office-Portfolio/blob/main/docs/README.fa.md)
 
 [![NOVA TECH](https://raw.githubusercontent.com/FarlandGame/Office-Portfolio/main/assets/nova-tech/promotion/fa/cover.png)](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/fa.md)
 
@@ -52,6 +52,8 @@
 شرکت NOVA TECH، مدیران و تمام اعداد آن فرضی‌اند. این یک پروژهٔ نمونه‌کار است؛ سفارش یک شرکت واقعی یا مدرک درآمد و موفقیت تجاری نیست.
 
 [NOVA TECH · گزارشی برای ویرایش و استفادهٔ دوباره](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/fa.md) · [بستهٔ کامل اصلی · ZIP · حدود ۶٫۸ مگابایت](https://github.com/FarlandGame/Office-Portfolio/releases/download/nova-tech-2026-v4/NOVA_TECH_2026_FINAL.zip)
+
+[ارائه‌های پاورپوینت 🎞️](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/powerpoint/fa.md)
 
 <!-- OFFICE_SHOWCASE_END -->
 
