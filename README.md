@@ -23,7 +23,7 @@ Pick a card to watch, read or download. Each section has its own introduction an
 | <a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/en.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/rokhdesk.svg" width="350" alt="RokhDesk · Android salon management"></a><br><a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/en.md">RokhDesk · Android salon management</a> | <a href="https://github.com/FarlandGame/Farland_autcliker"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/autoclicker.svg" width="350" alt="Farland_autcliker"></a><br><a href="https://github.com/FarlandGame/Farland_autcliker">Farland_autcliker</a> |
 | <a href="https://github.com/FarlandGame/Vexland_Manhunt"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/manhunt.svg" width="350" alt="Vexland_Manhunt"></a><br><a href="https://github.com/FarlandGame/Vexland_Manhunt">Vexland_Manhunt</a> | <a href="https://github.com/FarlandGame/GoldBrain"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/goldbrain.svg" width="350" alt="GoldBrain · archived source"></a><br><a href="https://github.com/FarlandGame/GoldBrain">GoldBrain · archived source</a> |
 | <a href="https://farlandgame.github.io/Music-Portfolio/?lang=en"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/music.svg" width="350" alt="Music · Persian & Japanese"></a><br><a href="https://farlandgame.github.io/Music-Portfolio/?lang=en">Music · Persian & Japanese</a> | <a href="https://github.com/FarlandGame/Visual-Animation-Tutorial"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/book.svg" width="350" alt="Visual Animation Tutorial · book"></a><br><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial">Visual Animation Tutorial · book</a> |
-| <a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.en.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/credentials.svg" width="350" alt="Credentials · speaking & swimming"></a><br><a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.en.md">Credentials · speaking & swimming</a> |  |
+| <a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.en.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/credentials.svg" width="350" alt="Credentials · speaking & swimming"></a><br><a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.en.md">Credentials · speaking & swimming</a> | <a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/en.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/office.svg" width="350" alt="Office · Word engineering"></a><br><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/en.md">Office · Word engineering</a> |
 
 <!-- PORTFOLIO_DIRECTORY_END -->
 
@@ -38,6 +38,23 @@ A commissioned Persian Android application for salon customer records, Jalali ap
 [RokhDesk](https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/en.md) · [GoldBrain](https://github.com/FarlandGame/GoldBrain)
 
 <!-- APPS_SHOWCASE_END -->
+
+<!-- OFFICE_SHOWCASE_START -->
+
+## [Office & Document Engineering](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/en.md)
+
+[![NOVA TECH](https://raw.githubusercontent.com/FarlandGame/Office-Portfolio/main/assets/nova-tech/promotion/en/cover.png)](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/en.md)
+
+A three-week Word project with a 24-page report, ten native charts, a reusable template and an Excel data model.
+
+> My new side quest: making the table of contents work as hard as the cover. 📄✨
+
+NOVA TECH, its executives and all company figures are fictional. This is a portfolio exercise, not a real company commission or evidence of business results.
+
+[NOVA TECH · a report built to edit](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/en.md) · [Complete original package · ZIP · 6.80 MB](https://github.com/FarlandGame/Office-Portfolio/releases/download/nova-tech-2026-v4/NOVA_TECH_2026_FINAL.zip)
+
+<!-- OFFICE_SHOWCASE_END -->
+
 
 <!-- LINKS_HUB_START -->
 <p align="center"><a href="https://farlandgame.github.io/Personal-Portfolio/links/?lang=en"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/links.svg" width="720" alt="Open all my links · animated cards & sound controls"></a></p>

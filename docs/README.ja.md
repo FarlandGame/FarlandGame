@@ -23,7 +23,7 @@
 | <a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/ja.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/rokhdesk.svg" width="350" alt="RokhDesk · Androidサロン管理"></a><br><a href="https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/ja.md">RokhDesk · Androidサロン管理</a> | <a href="https://github.com/FarlandGame/Farland_autcliker"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/autoclicker.svg" width="350" alt="Farland_autcliker"></a><br><a href="https://github.com/FarlandGame/Farland_autcliker">Farland_autcliker</a> |
 | <a href="https://github.com/FarlandGame/Vexland_Manhunt"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/manhunt.svg" width="350" alt="Vexland_Manhunt"></a><br><a href="https://github.com/FarlandGame/Vexland_Manhunt">Vexland_Manhunt</a> | <a href="https://github.com/FarlandGame/GoldBrain"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/goldbrain.svg" width="350" alt="GoldBrain · ソースアーカイブ"></a><br><a href="https://github.com/FarlandGame/GoldBrain">GoldBrain · ソースアーカイブ</a> |
 | <a href="https://farlandgame.github.io/Music-Portfolio/?lang=ja"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/music.svg" width="350" alt="音楽 · ペルシャ語と日本語"></a><br><a href="https://farlandgame.github.io/Music-Portfolio/?lang=ja">音楽 · ペルシャ語と日本語</a> | <a href="https://github.com/FarlandGame/Visual-Animation-Tutorial"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/book.svg" width="350" alt="Visual Animation Tutorial · 書籍"></a><br><a href="https://github.com/FarlandGame/Visual-Animation-Tutorial">Visual Animation Tutorial · 書籍</a> |
-| <a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.ja.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/credentials.svg" width="350" alt="証明書 · スピーチと水泳"></a><br><a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.ja.md">証明書 · スピーチと水泳</a> |  |
+| <a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.ja.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/credentials.svg" width="350" alt="証明書 · スピーチと水泳"></a><br><a href="https://github.com/FarlandGame/FarlandGame/blob/main/docs/credentials/README.ja.md">証明書 · スピーチと水泳</a> | <a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/ja.md"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/office.svg" width="350" alt="Office · Word文書設計"></a><br><a href="https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/ja.md">Office · Word文書設計</a> |
 
 <!-- PORTFOLIO_DIRECTORY_END -->
 
@@ -38,6 +38,23 @@
 [RokhDesk](https://github.com/FarlandGame/Apps-Portfolio/blob/main/projects/rokhdesk/ja.md) · [GoldBrain](https://github.com/FarlandGame/GoldBrain)
 
 <!-- APPS_SHOWCASE_END -->
+
+<!-- OFFICE_SHOWCASE_START -->
+
+## [Office・ドキュメント設計](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/ja.md)
+
+[![NOVA TECH](https://raw.githubusercontent.com/FarlandGame/Office-Portfolio/main/assets/nova-tech/promotion/ja/cover.png)](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/ja.md)
+
+3週間で制作したWord作品。24ページのレポート、10個のネイティブグラフ、再利用可能なテンプレート、Excelデータモデルを収録。
+
+> 新しいクエスト：目次にも表紙と同じくらい働いてもらおう。📄✨
+
+NOVA TECH、役員、企業データはすべて架空です。実在企業からの依頼や事業実績を示す資料ではなく、ポートフォリオ用の制作物です。
+
+[NOVA TECH · 編集を前提にしたレポート](https://github.com/FarlandGame/Office-Portfolio/blob/main/projects/nova-tech/ja.md) · [完全な原本パッケージ · ZIP · 6.80 MB](https://github.com/FarlandGame/Office-Portfolio/releases/download/nova-tech-2026-v4/NOVA_TECH_2026_FINAL.zip)
+
+<!-- OFFICE_SHOWCASE_END -->
+
 
 <!-- LINKS_HUB_START -->
 <p align="center"><a href="https://farlandgame.github.io/Personal-Portfolio/links/?lang=ja"><img src="https://raw.githubusercontent.com/FarlandGame/FarlandGame/main/assets/showcase/ja/links.svg" width="720" alt="すべてのリンク · 動くカードとサウンド設定"></a></p>
