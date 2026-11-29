@@ -6,7 +6,7 @@
 
 Я Бардия Ализаде (Кабир), также известный как Farland_game. Разрабатываю приложения для повседневных задач, создаю 3D-анимацию и готовлю наглядные учебные материалы.
 
-[Все разделы портфолио](#portfolio-directory) · [По рабочим вопросам](mailto:farland.game158@gmail.com) · [Все ссылки](https://farlandgame.github.io/Personal-Portfolio/links/?lang=ru)
+[Персональный сайт](https://farlandgame.github.io/?lang=ru) · [Все разделы портфолио](#portfolio-directory) · [По рабочим вопросам](mailto:farland.game158@gmail.com) · [Все ссылки](https://farlandgame.github.io/Personal-Portfolio/links/?lang=ru)
 
 <!-- SELECTED_WORK_START -->
 <a id="selected-work"></a>

@@ -6,7 +6,7 @@
 
 I’m Bardiya Alizadeh (Kabir), also known as Farland_game. My work includes apps for everyday tasks, 3D animation, and illustrated learning materials.
 
-[Browse the full portfolio](#portfolio-directory) · [Work enquiries](mailto:farland.game158@gmail.com) · [All links](https://farlandgame.github.io/Personal-Portfolio/links/?lang=en)
+[Personal website](https://farlandgame.github.io/?lang=en) · [Browse the full portfolio](#portfolio-directory) · [Work enquiries](mailto:farland.game158@gmail.com) · [All links](https://farlandgame.github.io/Personal-Portfolio/links/?lang=en)
 
 <!-- SELECTED_WORK_START -->
 <a id="selected-work"></a>

@@ -6,7 +6,7 @@
 
 بردیا علیزاده‌ام، ملقب به کبیر و با نام هنری Farland_game. برنامه‌های کاربردی می‌سازم، انیمیشن سه‌بعدی کار می‌کنم و برای آموزش، کتاب و ارائهٔ تصویری آماده می‌کنم.
 
-[همهٔ بخش‌های رزومه](#portfolio-directory) · [تماس کاری](mailto:farland.game158@gmail.com) · [همهٔ لینک‌ها](https://farlandgame.github.io/Personal-Portfolio/links/?lang=fa)
+[سایت شخصی و نمونه‌کارها](https://farlandgame.github.io/?lang=fa) · [همهٔ بخش‌های رزومه](#portfolio-directory) · [تماس کاری](mailto:farland.game158@gmail.com) · [همهٔ لینک‌ها](https://farlandgame.github.io/Personal-Portfolio/links/?lang=fa)
 
 <!-- SELECTED_WORK_START -->
 <a id="selected-work"></a>

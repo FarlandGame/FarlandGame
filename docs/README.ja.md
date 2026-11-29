@@ -6,7 +6,7 @@
 
 Bardiya Alizadeh（Kabir）です。Farland_gameの名前で、実用アプリの開発、3Dアニメーション制作、図解教材づくりに取り組んでいます。
 
-[すべての作品を見る](#portfolio-directory) · [仕事のお問い合わせ](mailto:farland.game158@gmail.com) · [すべてのリンク](https://farlandgame.github.io/Personal-Portfolio/links/?lang=ja)
+[個人ポートフォリオサイト](https://farlandgame.github.io/?lang=ja) · [すべての作品を見る](#portfolio-directory) · [仕事のお問い合わせ](mailto:farland.game158@gmail.com) · [すべてのリンク](https://farlandgame.github.io/Personal-Portfolio/links/?lang=ja)
 
 <!-- SELECTED_WORK_START -->
 <a id="selected-work"></a>
